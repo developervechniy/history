@@ -4,8 +4,8 @@
  * Используй только Publishable/anon key. Никогда не вставляй service_role/secret key в браузер.
  */
 window.APP_CONFIG = {
-  SUPABASE_URL: "ВСТАВЬ_PROJECT_URL",
-  SUPABASE_PUBLISHABLE_KEY: "ВСТАВЬ_PUBLISHABLE_KEY",
+  SUPABASE_URL: "https://riqvtyvsruqjpgpleih.supabase.co",
+  SUPABASE_PUBLISHABLE_KEY: "sb_publishable_aMklin6wFyOq8zRrPGDkxw_YhJw4ULZ",
   DEFAULT_STUDENTS: [
     { id: "annenkov", name: "Анненков", weight: 1 },
     { id: "bazeva", name: "Базева", weight: 1 },
